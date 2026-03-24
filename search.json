@@ -1,0 +1,30 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "我的个人主页",
+    "section": "",
+    "text": "学号：2025303120147\n姓名：你的真实姓名\n专业：你的专业名称\n\n\n\n\n\n学习方向：数据驱动的可重复性研究\n掌握工具：Quarto、Git\n\n\nThis is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+  },
+  {
+    "objectID": "index.html#基本信息",
+    "href": "index.html#基本信息",
+    "title": "我的个人主页",
+    "section": "",
+    "text": "学号：2025303120147\n姓名：你的真实姓名\n专业：你的专业名称"
+  },
+  {
+    "objectID": "index.html#课程相关",
+    "href": "index.html#课程相关",
+    "title": "我的个人主页",
+    "section": "",
+    "text": "学习方向：数据驱动的可重复性研究\n掌握工具：Quarto、Git\n\n\nThis is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  }
+]
